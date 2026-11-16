@@ -1,0 +1,9 @@
+| 预设      | 模型            | 推理强度 |
+| --------- | --------------- | -------- |
+| `minimal` | `gpt-6-luna`    | `medium` |
+| `low`     | `gpt-6.1-terra` | `medium` |
+| `medium`  | `gpt-6.1-sol`   | `low`    |
+| `high`    | `gpt-6.1-sol`   | `medium` |
+| `xhigh`   | `gpt-6.1-sol`   | `high`   |
+| `max`     | `gpt-6-astra`   | `low`    |
+| `ultra`   | `gpt-6-astra`   | `high`   |

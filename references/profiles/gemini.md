@@ -1,0 +1,9 @@
+| 预设      | 模型                | 推理强度 |
+| --------- | ------------------- | -------- |
+| `minimal` | `gemini-4-hydrogen` | `low`    |
+| `low`     | `gemini-4-hydrogen` | `medium` |
+| `medium`  | `gemini-4-argon`    | `low`    |
+| `high`    | `gemini-4-argon`    | `medium` |
+| `xhigh`   | `gemini-4-argon`    | `high`   |
+| `max`     | `gemini-4-carbon`   | `low`    |
+| `ultra`   | `gemini-4-carbon`   | `high`   |

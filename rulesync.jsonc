@@ -3,11 +3,11 @@
   "global": true,
   "targets": [
     "claudecode",
-    "codexcli"
+    "codexcli",
   ],
   "features": [
     "rules",
     "subagents"
   ],
-  "delete": false
+  "delete": true
 }

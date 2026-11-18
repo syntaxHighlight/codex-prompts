@@ -1,9 +1,7 @@
-| 预设      | 模型                | 推理强度 |
-| --------- | ------------------- | -------- |
-| `minimal` | `claude-haiku-5-5`  | `low`    |
-| `low`     | `claude-haiku-5-5`  | `medium` |
-| `medium`  | `claude-sonnet-5-5` | `medium` |
-| `high`    | `claude-opus-5-5`   | `medium` |
-| `xhigh`   | `claude-opus-5-5`   | `high`   |
-| `max`     | `claude-fable-5-2`  | `low`    |
-| `ultra`   | `claude-fable-5-2`  | `high`   |
+| 预设     | 模型               | 推理强度 |
+| -------- | ------------------ | -------- |
+| `low`    | `claude-haiku-5-5` | `low`    |
+| `medium` | `claude-haiku-5-5` | `high`   |
+| `high`   | `claude-opus-5-5`  | `medium` |
+| `xhigh`  | `claude-fable-5-2` | `low`    |
+| `max`    | `claude-fable-5-2` | `high`   |

@@ -4,6 +4,8 @@
   "targets": [
     "claudecode",
     "codexcli",
+    "antigravity-ide",
+    "antigravity-cli",
   ],
   "features": [
     "rules",

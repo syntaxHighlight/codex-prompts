@@ -2,8 +2,14 @@
 targets:
   - codexcli
   - claudecode
+  - antigravity-ide
+  - antigravity-cli
 name: orchestrator
 description: 协调需持续交接或集成决策的多个任务；派发须满足 delegation.md 门槛。
+antigravity-cli:
+  mainAgent: false
+  model: inherit
+  tools: [read_file, run_command, invoke_subagent, send_message]
 codexcli:
   sandbox_mode: workspace-write
 ---

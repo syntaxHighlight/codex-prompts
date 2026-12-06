@@ -2,8 +2,14 @@
 targets:
   - codexcli
   - claudecode
+  - antigravity-ide
+  - antigravity-cli
 name: implementer
 description: 实现边界明确的功能切片或缺陷修复，并运行与改动相称的验证。
+antigravity-cli:
+  mainAgent: false
+  model: inherit
+  tools: [read_file, edit_file, write_file, run_command]
 codexcli:
   sandbox_mode: workspace-write
 ---

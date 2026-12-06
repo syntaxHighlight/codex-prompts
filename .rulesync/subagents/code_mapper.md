@@ -2,8 +2,14 @@
 targets:
   - codexcli
   - claudecode
+  - antigravity-ide
+  - antigravity-cli
 name: code_mapper
 description: 只读定位代码入口、调用路径、依赖和职责边界；适合需要压缩大量代码上下文的调查。
+antigravity-cli:
+  mainAgent: false
+  model: inherit
+  tools: [read_file]
 codexcli:
   sandbox_mode: read-only
 claudecode:

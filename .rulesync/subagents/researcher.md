@@ -2,8 +2,14 @@
 targets:
   - codexcli
   - claudecode
+  - antigravity-ide
+  - antigravity-cli
 name: researcher
 description: 只读研究外部文档、版本变化和 API 行为；核实技术选型依据并返回带来源的精简结论。
+antigravity-cli:
+  mainAgent: false
+  model: inherit
+  tools: [read_file]
 codexcli:
   sandbox_mode: read-only
 claudecode:

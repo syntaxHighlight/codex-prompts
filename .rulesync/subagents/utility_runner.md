@@ -2,8 +2,14 @@
 targets:
   - codexcli
   - claudecode
+  - antigravity-ide
+  - antigravity-cli
 name: utility_runner
 description: 执行批量检索、日志筛选、计数和诊断；仅在明确指定文件和任务范围时进行机械修改。
+antigravity-cli:
+  mainAgent: false
+  model: inherit
+  tools: [read_file, edit_file, write_file, run_command]
 codexcli:
   sandbox_mode: workspace-write
 ---

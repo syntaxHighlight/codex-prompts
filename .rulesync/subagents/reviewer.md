@@ -2,8 +2,14 @@
 targets:
   - codexcli
   - claudecode
+  - antigravity-ide
+  - antigravity-cli
 name: reviewer
 description: 独立审查正确性、回归、安全、性能和迁移兼容性；用于需要独立复核的代码改动。
+antigravity-cli:
+  mainAgent: false
+  model: inherit
+  tools: [read_file]
 codexcli:
   sandbox_mode: read-only
 claudecode:

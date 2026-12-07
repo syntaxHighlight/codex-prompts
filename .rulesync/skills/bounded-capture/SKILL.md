@@ -1,3 +1,10 @@
+---
+name: bounded-capture
+description: >-
+  采集截图（screenshot）、录屏、连续帧、性能 trace/profiling 或纹理/几何等资源转储（frame capture/dump），以及清理本次任务产生的采集与诊断临时产物时使用；不负责通用工作区文件整理、普通构建产物清理或提交。
+targets:
+  - '*'
+---
 # 有界采集与运行产物
 
 ## 采集

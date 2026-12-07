@@ -1,3 +1,10 @@
+---
+name: git-workflow
+description: >-
+  执行 git 提交、创建/切换/删除分支、合并、rebase、stash、cherry-pick、revert、reset、推送、历史改写或发 PR 前使用；普通代码编辑和只读 status/diff 检查不触发。常规 Git 写操作直接使用；涉及分组提交或整理历史时与工作区整理类技能并用，并叠加遵守本技能的安全保护与提交格式。
+targets:
+  - '*'
+---
 # Git 工作流
 
 ## 范围

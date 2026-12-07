@@ -9,7 +9,7 @@ description: 只读定位代码入口、调用路径、依赖和职责边界；�
 antigravity-cli:
   mainAgent: false
   model: inherit
-  tools: [read_file]
+  tools: [read_file, run_command]
 codexcli:
   sandbox_mode: read-only
 claudecode:

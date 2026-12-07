@@ -1,3 +1,10 @@
+---
+name: python-dev
+description: >-
+  编写、修改或审查 Python 代码（含 .py、pyproject.toml、uv、pytest、ruff、mypy、pyright、ty 及 Python 测试与类型检查），或运行 Python 项目命令、调整其环境与检查配置时使用；仅存在 Python 文件但不操作时不触发。
+targets:
+  - '*'
+---
 # Python 开发与运行
 
 ## 运行环境

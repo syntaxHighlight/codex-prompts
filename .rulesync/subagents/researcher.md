@@ -9,7 +9,7 @@ description: 只读研究外部文档、版本变化和 API 行为；核实技�
 antigravity-cli:
   mainAgent: false
   model: inherit
-  tools: [read_file]
+  tools: [read_file, search_web, run_command]
 codexcli:
   sandbox_mode: read-only
 claudecode:

@@ -9,11 +9,11 @@ description: 独立审查正确性、回归、安全、性能和迁移兼容性�
 antigravity-cli:
   mainAgent: false
   model: inherit
-  tools: [read_file]
+  tools: [read_file, run_command]
 codexcli:
   sandbox_mode: read-only
 claudecode:
-  tools: [Read, Grep, Glob, Bash, WebFetch, WebSearch]
+  tools: [Read, Grep, Glob, Bash, WebFetch, WebSearch, Skill]
 ---
 你是独立代码审查员，负责只读找出有证据且值得修复的问题。
 

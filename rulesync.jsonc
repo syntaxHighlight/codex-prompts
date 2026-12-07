@@ -5,11 +5,13 @@
     "claudecode",
     "codexcli",
     "antigravity-ide",
-    "antigravity-cli",
+    "antigravity-cli"
   ],
   "features": [
     "rules",
-    "subagents"
+    "subagents",
+    "skills"
   ],
-  "delete": true
+  "delete": true,
+  "preserveUnownedSkills": true
 }

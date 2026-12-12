@@ -1,7 +1,7 @@
 ---
 name: python-dev
 description: >-
-  编写、修改或审查 Python 代码（含 .py、pyproject.toml、uv、pytest、ruff、mypy、pyright、ty 及 Python 测试与类型检查），或运行 Python 项目命令、调整其环境与检查配置时使用；仅存在 Python 文件但不操作时不触发。
+  编写、修改或审查 Python 代码，运行 Python 项目命令，或调整 pyproject.toml、项目环境、测试与类型检查配置时使用。仅存在 Python 文件时不触发。
 targets:
   - '*'
 ---
@@ -29,5 +29,6 @@ targets:
 ## 检查与交付
 
 - 沿用项目已有的 ty、Pyright/Pylance、mypy 等类型检查工具及其严格模式或严格诊断配置。项目未全局开启严格模式且开启超出任务范围时，只保证本次改动达标并报告既有缺口。
-- 运行与改动相关的类型检查、lint 和测试；编辑器中的 Pylance 诊断不能代替命令行或 CI 检查结果。
+- 运行与改动相关的类型检查、lint 和测试。以命令行或 CI 结果为准，编辑器中的 Pylance 诊断仅作参考。
+- 只读任务仅运行无写入副作用的检查。检查需要更新环境、缓存或其他文件时，改用只读方式或说明验证缺口。
 - 项目没有类型检查入口时明确报告缺口；新增检查工具或全局配置前先问用户。

@@ -12,6 +12,12 @@
     "subagents",
     "skills"
   ],
-  "delete": true,
-  "preserveUnownedSkills": true
+  "sources": [
+    { "source": "https://github.com/syntaxHighlight/gnosis.git", "transport": "git", "path": "skills/setup", "skills": ["*"] },
+    { "source": "https://github.com/syntaxHighlight/gnosis.git", "transport": "git", "path": "skills/planning", "skills": ["*"] },
+    { "source": "https://github.com/syntaxHighlight/gnosis.git", "transport": "git", "path": "skills/execution", "skills": ["*"] },
+    { "source": "https://github.com/syntaxHighlight/gnosis.git", "transport": "git", "path": "skills/maintenance", "skills": ["*"] },
+    { "source": "https://github.com/syntaxHighlight/gnosis.git", "transport": "git", "path": "skills/presentation", "skills": ["*"] }
+  ],
+  "delete": true
 }
